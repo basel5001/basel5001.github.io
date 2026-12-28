@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Renovate Bot
-        uses: renovatebot/github-action@v48.0.1
+        uses: renovatebot/github-action@v48.0.3
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           configurationFile: renovate.json
